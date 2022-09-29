@@ -24,7 +24,7 @@ php composer.phar create-project novosga/novosga novosga "1.*"
 *Ou a versão de desenvolvimento*
 
 ```sh
-git clone https://github.com/novosga/novosga
+git clone https://github.com/branux/novosga-1
 cd novosga
 php composer.phar install
 ```
