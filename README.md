@@ -1,17 +1,17 @@
 # Novo SGA
 
-Support queue management system.
+Suporte ao sistema de gerenciamento de filas.
 
 
-## Installation
+## Instalação
 
 ### Via Composer
 
-Create project:
+Criar projeto:
 
     composer create-project "novosga/novosga:^2.1" novosga2
 
-Run app installation command and follow instructions:
+Execute o comando de instalação do aplicativo e siga as instruções:
 
     export APP_ENV=prod
     export LANGUAGE=pt_BR
@@ -22,48 +22,49 @@ Run app installation command and follow instructions:
 
 ### Via Docker
 
-Documentation in the Novo SGA official [docker repository](https://github.com/novosga/docker/tree/master/novosga-2.1).
-
+Documentação no agente docker do Novo SGA oficial - docker repository:(https://github.com/novosga/docker/tree/master/novosga-2.1).
 
 ### Via Git
 
-Clone repository:
+Operação clonada:
 
     git clone https://github.com/novosga/novosga.git novosga2
 
-Then follow Composer install instruction.
+Em seguida, siga as instruções de instalação do Composer.
 
 
-### Automated installation
+### Instalação
 
-To automated installation you need to set up the following environment variables before run `novosga:install` command:
+Para instalação, você precisa configurar as seguintes variáveis de ambiente antes de executar o `novosga:install` comando:
 
-**Database**
+**Base de dados**
 
 - DATABASE_URL
 
-**Default administrator user**
+**Usuário padrão**
 
 - NOVOSGA_ADMIN_USERNAME
 - NOVOSGA_ADMIN_PASSWORD
 - NOVOSGA_ADMIN_FIRSTNAME
 - NOVOSGA_ADMIN_LASTNAME
 
-**Default unity**
+**Unidade padrão**
 
 - NOVOSGA_UNITY_NAME
 - NOVOSGA_UNITY_CODE
 
-**Default priority 0**
+**Prioridade padrão 0**
 
 - NOVOSGA_NOPRIORITY_NAME
 - NOVOSGA_NOPRIORITY_DESCRIPTION
 
-**Default priority 1**
+**Prioridade padrão 0 1**
 
 - NOVOSGA_PRIORITY_NAME
 - NOVOSGA_PRIORITY_DESCRIPTION
 
-**Default attendance place**
+**Local de atendimento padrão**
 
 - NOVOSGA_PLACE_NAME
+
+Mais detalhes me envie uma mensagem que ajudo a você instalar e a atender melhor este projeto: branux@gmail.com
